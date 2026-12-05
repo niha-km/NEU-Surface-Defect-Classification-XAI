@@ -1,0 +1,4 @@
+MobileNetV3-Large achieved 100% test accuracy on the NEU-CLS test set.
+No misclassified test samples were found.
+Test Accuracy: 100.00%
+Test Loss: 0.0339

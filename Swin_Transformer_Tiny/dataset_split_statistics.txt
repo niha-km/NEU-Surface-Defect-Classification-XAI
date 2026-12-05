@@ -1,0 +1,8 @@
+Train+Val Size: 1440
+Test Size: 360
+
+Train+Val Distribution
+Counter({2: 240, 0: 240, 3: 240, 1: 240, 4: 240, 5: 240})
+
+Test Distribution
+Counter({4: 60, 2: 60, 5: 60, 3: 60, 1: 60, 0: 60})
