@@ -1,16 +1,16 @@
 # Comparative Analysis of Deep Learning Models for Surface Defect Classification on the NEU Dataset with Explainable AI
 
-##  Project Overview
+## Project Overview
 
 Early and accurate detection of surface defects is essential for maintaining product quality, reducing material waste, and improving industrial manufacturing efficiency.
 
 This project presents a comparative analysis of three deep learning architectures for automated steel surface defect classification using the NEU Surface Defect Dataset.
 
-The study evaluates MobileNetV3-Large, ConvNeXt-Tiny, and Swin-Tiny Transformer based on their classification performance, computational complexity, and inference time.
+The study evaluates MobileNetV3-Large, ConvNeXt-Tiny, and Swin-Tiny Transformer based on classification performance, computational complexity, and inference time.
 
 Additionally, Explainable Artificial Intelligence (XAI) techniques are implemented to understand and interpret model predictions, making the classification process more transparent and interpretable.
 
-##  Project Objectives
+## Project Objectives
 
 - Develop an automated steel surface defect classification system.
 - Train and evaluate three different deep learning architectures.
@@ -20,7 +20,7 @@ Additionally, Explainable Artificial Intelligence (XAI) techniques are implement
 - Implement Explainable AI techniques to interpret model predictions.
 - Compare attribution behavior and faithfulness across different explanation methods.
 
-##  Dataset
+## Dataset
 
 **NEU Surface Defect Dataset**
 
@@ -35,9 +35,7 @@ The dataset contains six categories of steel surface defects:
 | 5 | Rolled-in Scale |
 | 6 | Scratches |
 
-##  Deep Learning Models
-
-Three deep learning architectures are evaluated:
+## Deep Learning Models
 
 ### 1. MobileNetV3-Large
 A lightweight and computationally efficient convolutional neural network designed to provide strong performance with fewer parameters and lower computational requirements.
@@ -48,7 +46,7 @@ A modern convolutional neural network architecture that incorporates design impr
 ### 3. Swin-Tiny Transformer
 A hierarchical vision transformer that uses shifted-window self-attention mechanisms to capture visual features at different scales.
 
-##  Model Performance Comparison
+## Model Performance Comparison
 
 The three architectures are evaluated on the test dataset.
 
@@ -64,7 +62,7 @@ Swin-Tiny achieved the highest test accuracy of 99.72%, correctly classifying 35
 
 MobileNetV3-Large demonstrated computational efficiency with fewer parameters and lower computational requirements among the evaluated architectures.
 
-##  Evaluation Metrics
+## Evaluation Metrics
 
 The models are compared using the following performance metrics:
 
@@ -77,9 +75,9 @@ The models are compared using the following performance metrics:
 - Computational Complexity
 - Inference Time
 
-##  Explainable Artificial Intelligence (XAI)
+## Explainable Artificial Intelligence (XAI)
 
-To improve model interpretability, multiple Explainable AI techniques are employed to analyze how the deep learning models make classification decisions.
+Multiple Explainable AI techniques are employed to analyze how the deep learning models make classification decisions.
 
 ### Gradient-Based Explanation Methods
 
@@ -98,44 +96,90 @@ To improve model interpretability, multiple Explainable AI techniques are employ
 
 The XAI analysis investigates attribution behavior and faithfulness across different models and explanation methods.
 
-##  Technologies Used
+## Results and Visualizations
+
+The experimental results and Explainable AI visualizations are organized separately for each deep learning architecture.
+
+### Model Results
+
+- [MobileNetV3-Large Results](results/MobileNetV3_Large/)
+- [ConvNeXt-Tiny Results](results/ConvNeXt_Tiny/)
+- [Swin-Tiny Transformer Results](results/Swin_Transformer_Tiny/)
+
+Each model results folder contains available XAI visualizations, prediction outputs, selected XAI samples, and quantitative evaluation files.
+
+### Explainable AI Visualizations
+
+The visual explanations are organized by method within each model folder:
+
+- Grad-CAM
+- Grad-CAM++
+- GradientSHAP
+- Integrated Gradients
+- LIME
+- Original test images
+
+Swin-Tiny results also include Attention Rollout where implemented.
+
+### Quantitative XAI Analysis
+
+The repository includes supporting CSV files for:
+
+- XAI faithfulness metrics
+- XAI method similarity
+- XAI summary results
+- Test predictions
+- Selected XAI samples
+
+For additional model performance comparisons, refer to [model_comparison.xlsx](model_comparison.xlsx).
+
+## Technologies Used
 
 - Python
 - Google Colab
-- Deep Learning
-- Computer Vision
+- PyTorch
+- Torchvision
 - NumPy
 - Pandas
 - Matplotlib
 - Scikit-learn
 - Explainable Artificial Intelligence
 
-Refer to the individual notebooks for the exact deep learning framework and package dependencies.
-
-##  Repository Structure
+## Repository Structure
 
 ```text
 NEU-Surface-Defect-Classification-XAI/
 │
 ├── ConvNeXt_Tiny/
-│
 ├── MobileNetV3_Large/
-│
 ├── Swin_Transformer_Tiny/
 │
-├── convnext_tiny_surface_defect.ipynb
-├── mobilenetv3_surface_defect.ipynb
-├── swin_tiny_surface_defect.ipynb
+├── results/
+│   ├── ConvNeXt_Tiny/
+│   │   ├── GradCAM/
+│   │   ├── GradCAMPlusPlus/
+│   │   ├── GradientSHAP/
+│   │   ├── IntegratedGradients/
+│   │   ├── LIME/
+│   │   └── Original/
+│   │
+│   ├── MobileNetV3_Large/
+│   │   └── XAI results and evaluation files
+│   │
+│   └── Swin_Transformer_Tiny/
+│       └── XAI results and evaluation files
+│
+├── convnext_tiny_surface_defect .ipynb
+├── mobilenetv3_surface_defect .ipynb
+├── swin_tiny_surface_defect .ipynb
 │
 ├── model_comparison.xlsx
-│
+├── requirements.txt
 ├── README.md
 └── .gitignore
 ```
 
-The model folders contain the corresponding project artifacts and supporting outputs.
-
-##  Key Findings
+## Key Findings
 
 - Swin-Tiny achieved the highest classification accuracy of 99.72%.
 - ConvNeXt-Tiny and MobileNetV3-Large achieved 99.17% accuracy.
@@ -144,34 +188,26 @@ The model folders contain the corresponding project artifacts and supporting out
 - Multiple XAI techniques provided insights into model predictions and feature attribution.
 - The study highlights the importance of balancing predictive performance, computational efficiency, and interpretability.
 
-##  Applications
-This research can contribute to:
+## Applications
 
-Automated industrial quality inspection.
-
-Steel surface defect identification.
-
-Manufacturing quality control.
-
-Intelligent visual inspection systems.
-
-Explainable deep learning applications.
+- Automated industrial quality inspection
+- Steel surface defect identification
+- Manufacturing quality control
+- Intelligent visual inspection systems
+- Explainable deep learning applications
 
 ## Project Resources
 
-Dataset: NEU Surface Defect Dataset.
-
-Development Environment: Google Colab.
-
-Implementation: Refer to the individual Jupyter notebooks.
-
-Experimental Results: Refer to the model folders and model_comparison.xlsx.
+- **Dataset:** NEU Surface Defect Dataset
+- **Development Environment:** Google Colab
+- **Implementation:** Individual Jupyter notebooks
+- **Experimental Results:** Model-specific results folders and model_comparison.xlsx
 
 ## Author
 
-Niha K M
+**Niha K M**
 
-GitHub: @niha-km
+GitHub: [@niha-km](https://github.com/niha-km)
 
 ## Conclusion
 
