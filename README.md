@@ -145,7 +145,7 @@ The model folders contain the corresponding project artifacts and supporting out
 - The study highlights the importance of balancing predictive performance, computational efficiency, and interpretability.
 
 ##  Applications
-his research can contribute to:
+This research can contribute to:
 
 Automated industrial quality inspection.
 
@@ -157,7 +157,7 @@ Intelligent visual inspection systems.
 
 Explainable deep learning applications.
 
- Project Resources
+## Project Resources
 
 Dataset: NEU Surface Defect Dataset.
 
@@ -167,13 +167,13 @@ Implementation: Refer to the individual Jupyter notebooks.
 
 Experimental Results: Refer to the model folders and model_comparison.xlsx.
 
- Author
+## Author
 
 Niha K M
 
 GitHub: @niha-km
 
- Conclusion
+## Conclusion
 
 This project presents a comparative study of three deep learning architectures for steel surface defect classification, incorporating Explainable AI to improve prediction interpretability.
 
