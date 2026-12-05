@@ -173,7 +173,7 @@ Niha K M
 
 GitHub: @niha-km
 
-📌 Conclusion
+ Conclusion
 
 This project presents a comparative study of three deep learning architectures for steel surface defect classification, incorporating Explainable AI to improve prediction interpretability.
 
