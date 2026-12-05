@@ -1,0 +1,7 @@
+test_position,dataset_index,true_label,pred_label,confidence,correct,status
+10,160,0,0,0.9999732971191406,True,Correct
+16,287,0,0,0.9999496936798096,True,Correct
+7,519,1,1,0.9456930756568909,True,Correct
+8,582,1,1,0.9929643869400024,True,Correct
+2,748,2,2,0.9999974966049194,True,Correct
+160,58,0,2,0.9839476346969604,False,Misclassified
